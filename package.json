@@ -1,0 +1,29 @@
+{
+  "name": "rendaextra-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for rendaextra.pt — independent work, freelance and side-income opportunities in Portugal (PT-PT).",
+  "type": "module",
+  "bin": {
+    "rendaextra-mcp": "bin/stdio-bridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.reference.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "portugal",
+    "jobs",
+    "freelance",
+    "gig-economy"
+  ],
+  "homepage": "https://www.rendaextra.pt",
+  "license": "MIT",
+  "author": "rafaellopes"
+}
