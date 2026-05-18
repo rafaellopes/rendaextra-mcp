@@ -9,6 +9,7 @@
   "files": [
     "bin/",
     "server.reference.js",
+    "Dockerfile",
     "README.md",
     "LICENSE"
   ],
